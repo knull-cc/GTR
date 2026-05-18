@@ -1,6 +1,6 @@
 model_name=GTR
 
-root_path_name=./dataset/
+root_path_name=./dataset/PEMS
 data_path_name=PEMS03.npz
 model_id_name=PEMS03
 data_name=PEMS

@@ -1,6 +1,6 @@
 model_name=GTR
 
-root_path_name=./dataset/
+root_path_name=./dataset/Solar
 data_path_name=solar_AL.txt
 model_id_name=Solar
 data_name=Solar
